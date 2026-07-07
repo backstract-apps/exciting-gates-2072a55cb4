@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: exciting-gates-2072a55cb4-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: exciting-gates-2072a55cb4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
